@@ -1,0 +1,42 @@
+// Program: HelloPrinter
+// Description: Prints a sequence of numbers from 0-9 that have been modified to add n to each number, and will print ½ the number if it is divisible by 2, and will print 0 is the number is divisible by 3
+
+// Code:
+
+public class HelloPrinter {
+	// Prints modified sequence using a for loop to modify each number
+	public static void printCount(int n) {
+		for (int i = 0; i <= 9; i++) {
+			if (i % 2 == 0) {
+				System.out.print((i / 2 + n) + " ");
+			} else if (i % 3 == 0) {
+				System.out.print(0 + " ");
+			} else {
+				System.out.print(i + " ");
+			}
+		}
+		System.out.println();
+	}
+
+	// Prints modified sequence using a while loop to modify each number
+        public static void printCountWhile(int n) {
+        	int i = 0;
+        	while (i <= 9) {
+        		if (i % 2 == 0) {
+        			System.out.print((i / 2 + n) + " ");
+        		} else if (i % 3 == 0) {
+        			System.out.print(0 + " ");
+        		} else {
+        			System.out.print(i + " ");
+        		}
+        		i++;
+        	}
+        	System.out.println();
+        }
+	
+	// Main method that calls both printCount and printCountWhile with n = 5
+	public static void main(String[] args) {
+		printCount(5);
+		printCountWhile(5);
+	}
+}
